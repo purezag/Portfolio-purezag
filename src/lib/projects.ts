@@ -211,32 +211,6 @@ export const projects: Project[] = [
     screens: 5,
   },
   {
-    id: "open",
-    name: "Open",
-    logo: "/media/logos/open.svg",
-    platform: "web",
-    status: "production",
-    type: { pt: "Sistema interativo", en: "Interactive system" },
-    year: "2026",
-    role: { pt: "Design & desenvolvimento", en: "Design & development" },
-    stack: [],
-    summary: {
-      pt: "Sistema interativo de divulgação de empreendimentos.",
-      en: "Interactive showcase system for real estate developments.",
-    },
-    description: [
-      {
-        pt: "Sistema de divulgação de empreendimentos da Open Construtora, totalmente interativo: o visitante explora cada empreendimento de forma imersiva, em vez de só rolar uma página.",
-        en: "A fully interactive showcase system for Open Construtora's developments: visitors explore each project in an immersive way instead of just scrolling a page.",
-      },
-      {
-        pt: "O projeto está em produção — telas e detalhes chegam assim que for publicado.",
-        en: "The project is in production — screens and details will follow once it launches.",
-      },
-    ],
-    screens: 0,
-  },
-  {
     id: "no-esquema",
     name: "No Esquema",
     logo: "/media/logos/no-esquema.png",
