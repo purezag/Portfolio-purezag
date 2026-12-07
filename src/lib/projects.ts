@@ -25,6 +25,130 @@ const euvatarNote: Localized = {
 
 export const projects: Project[] = [
   {
+    id: "nervura",
+    name: "Nervura",
+    logo: "/media/logos/nervura.svg",
+    platform: "web",
+    status: "study",
+    type: { pt: "Site de construtora · estudo", en: "Construction company website · study" },
+    year: "2026",
+    role: { pt: "Marca, design & desenvolvimento", en: "Brand, design & development" },
+    stack: ["React", "TypeScript", "Vite", "CSS Modules", "GSAP", "Lenis", "three.js"],
+    url: "https://nervura.purezag.dev",
+    summary: {
+      pt: "Construtora com a obra à vista: abertura que concreta os pilares da marca, andamento de cada prédio e maquete 3D da cidade.",
+      en: "A builder with the work in plain sight: an opening that pours the brand’s pillars, progress for every building and a 3D model of the city.",
+    },
+    description: [
+      {
+        pt: "Site de uma construtora em Cabo Sereno, cidade litorânea inventada para o projeto. Cinco empreendimentos, do lançamento à entrega, cada um com página própria, logo, galeria, ficha, andamento da obra por etapa e fotos do canteiro. Na home, o trilho dos empreendimentos corre na horizontal preso à rolagem, os números giram como odômetro e os capítulos da cidade se empilham.",
+        en: "Website for a builder in Cabo Sereno, a coastal city invented for the project. Five developments, from launch to handover, each with its own page, logo, gallery, specs, stage-by-stage construction progress and site photos. On the home page the developments rail runs sideways with the scroll, the figures roll like an odometer and the city chapters stack up.",
+      },
+      {
+        pt: "Identidade própria em grafite e corten, com Archivo larga nos títulos e IBM Plex Mono nas etiquetas e coordenadas. A cidade foi desenhada do zero e vira planta 2D e maquete 3D em three.js com os cinco prédios e a sede. Português, inglês e espanhol, tema escuro e claro e o programa Canteiro Aberto com placa própria.",
+        en: "Its own graphite and corten identity, with wide Archivo for headings and IBM Plex Mono for labels and coordinates. The city was drawn from scratch and becomes a 2D plan and a three.js 3D model with the five buildings and the head office. Portuguese, English and Spanish, dark and light themes, and the Canteiro Aberto programme with its own site board.",
+      },
+    ],
+    note: {
+      pt: "Projeto de estudo com marca e cidade fictícias criadas por mim: a Nervura e Cabo Sereno não existem. Telefones, endereços, valores e números são de exemplo e as fotos vêm de banco de imagens.",
+      en: "A study project with a fictional brand and city I created: Nervura and Cabo Sereno do not exist. Phone numbers, addresses, prices and figures are placeholders and the photos come from stock libraries.",
+    },
+    screens: 5,
+  },
+  {
+    id: "soleira",
+    name: "Soleira",
+    logo: "/media/logos/soleira.svg",
+    platform: "web",
+    status: "study",
+    type: { pt: "Site de imobiliária · estudo", en: "Real estate website · study" },
+    year: "2026",
+    role: { pt: "Marca, design & desenvolvimento", en: "Brand, design & development" },
+    stack: ["React", "TypeScript", "Vite", "CSS Modules", "GSAP", "Lenis", "three.js"],
+    url: "https://soleira.purezag.dev",
+    summary: {
+      pt: "Imobiliária com a busca sobre o filme aéreo da cidade, página para cada imóvel e lançamentos.",
+      en: "A real estate agency with search laid over the city’s aerial film, a page for every listing and new developments.",
+    },
+    description: [
+      {
+        pt: "Site de uma imobiliária em Cabo Sereno. A busca para comprar e alugar fica sobre o filme aéreo do topo; os resultados filtram por bairro, tipo, faixa de valor e código, e cada um dos 24 imóveis tem página com fotos, valores e condições. Os lançamentos ganham página por empreendimento e o Anuncie seu imóvel recebe o proprietário.",
+        en: "Website for a real estate agency in Cabo Sereno. Search for buying and renting sits over the aerial film at the top; results filter by neighbourhood, type, price range and code, and each of the 24 listings has a page with photos, prices and terms. New developments get a page each and the List your property page welcomes owners.",
+      },
+      {
+        pt: "Identidade em verde-garrafa e papel, com Instrument Serif nos títulos e Inter Tight no texto. A maquete 3D da cidade mostra os imóveis e as três filiais, cada uma com o seu WhatsApp. Português, inglês e espanhol, com tema claro e escuro.",
+        en: "A bottle-green and paper identity, with Instrument Serif for headings and Inter Tight for text. The 3D city model shows the listings and the three branches, each with its own WhatsApp. Portuguese, English and Spanish, with light and dark themes.",
+      },
+    ],
+    note: {
+      pt: "Projeto de estudo com marca e cidade fictícias criadas por mim: a Soleira e Cabo Sereno não existem. Telefones, endereços, valores e números são de exemplo e as fotos vêm de banco de imagens.",
+      en: "A study project with a fictional brand and city I created: Soleira and Cabo Sereno do not exist. Phone numbers, addresses, prices and figures are placeholders and the photos come from stock libraries.",
+    },
+    screens: 5,
+  },
+  {
+    id: "alcantil",
+    name: "Alcantil",
+    logo: "/media/logos/alcantil.svg",
+    platform: "web",
+    status: "study",
+    type: { pt: "Site de restaurante e eventos · estudo", en: "Restaurant & events website · study" },
+    year: "2026",
+    role: { pt: "Marca, design & desenvolvimento", en: "Brand, design & development" },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "Lenis", "Sanity"],
+    url: "https://alcantil.purezag.dev",
+    summary: {
+      pt: "Restaurante e espaço de eventos no alto da falésia, com agenda que se atualiza sozinha e orçamento direto no WhatsApp.",
+      en: "A restaurant and event venue on top of a cliff, with a calendar that updates itself and quotes straight to WhatsApp.",
+    },
+    description: [
+      {
+        pt: "Site de um restaurante e espaço de eventos em Cabo Sereno: casamentos, corporativos e festas, agenda com página por evento, cardápio por momento do dia, galeria e contato. A agenda de exemplo é calculada a partir da data de hoje, então sempre há eventos à frente, e o que termina sai sozinho, sem novo deploy.",
+        en: "Website for a restaurant and event venue in Cabo Sereno: weddings, corporate events and parties, a calendar with a page per event, a menu for each time of day, a gallery and contact. The sample calendar is computed from today’s date, so there are always events ahead, and whatever ends drops off on its own, with no new deploy.",
+      },
+      {
+        pt: "Next.js 16 com Cache Components, Tailwind CSS 4, GSAP e Lenis no movimento e Sanity como CMS opcional. O orçamento em etapas é validado no servidor e abre o WhatsApp com o pedido pronto; o aviso de aberto agora e o pôr do sol do dia são calculados para a posição da casa. Identidade em vinho, papel e coral, com DM Serif Display.",
+        en: "Next.js 16 with Cache Components, Tailwind CSS 4, GSAP and Lenis for motion and Sanity as an optional CMS. The step-by-step quote form is validated on the server and opens WhatsApp with the request ready; the open-now badge and the day’s sunset are calculated for the venue’s location. A wine, paper and coral identity, with DM Serif Display.",
+      },
+    ],
+    note: {
+      pt: "Projeto de estudo com marca e cidade fictícias criadas por mim: o Alcantil e Cabo Sereno não existem. Telefones, endereços, valores e números são de exemplo e as fotos vêm de banco de imagens.",
+      en: "A study project with a fictional brand and city I created: Alcantil and Cabo Sereno do not exist. Phone numbers, addresses, prices and figures are placeholders and the photos come from stock libraries.",
+    },
+    screens: 5,
+  },
+  {
+    id: "marulho",
+    name: "Marulho",
+    logo: "/media/logos/marulho.svg",
+    platform: "web",
+    status: "study",
+    type: { pt: "Site de pousada · estudo", en: "Boutique hotel website · study" },
+    year: "2026",
+    role: { pt: "Marca, design & desenvolvimento", en: "Brand, design & development" },
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "GSAP", "Lenis", "next-intl", "Sanity"],
+    url: "https://marulho.purezag.dev",
+    summary: {
+      pt: "Pousada boutique de frente para o mar com reserva direta: o hóspede escolhe datas e pessoas e chega ao canal de reserva com tudo preenchido.",
+      en: "A seafront boutique inn with direct booking: guests pick dates and party size and reach the booking channel with everything filled in.",
+    },
+    description: [
+      {
+        pt: "Vitrine em três idiomas de uma pousada boutique em Cabo Sereno: home, quartos com página própria, a pousada, a cidade, contato e reserva. O calendário de intervalo leva datas, hóspedes e quarto ao destino da reserva, que pode ser o WhatsApp, o link do motor de reservas ou o motor dentro da página.",
+        en: "A three-language showcase for a boutique inn in Cabo Sereno: home, rooms with their own pages, the inn, the city, contact and booking. The range calendar carries dates, guests and room to the booking destination, which can be WhatsApp, a booking-engine link or the engine embedded in the page.",
+      },
+      {
+        pt: "Next.js 16 com next-intl, Tailwind CSS 4, GSAP com ScrollTrigger e Lenis, e Sanity como CMS opcional. Abertura na linha do horizonte, terraço que se abre em tela cheia na rolagem, mapa da cidade desenhado do zero e dados estruturados de hospedagem. Identidade em anil, pérola e latão, com Bodoni Moda.",
+        en: "Next.js 16 with next-intl, Tailwind CSS 4, GSAP with ScrollTrigger and Lenis, and Sanity as an optional CMS. An opening on the horizon line, a terrace that opens full screen as you scroll, a city map drawn from scratch and structured data for lodging. An indigo, pearl and brass identity, with Bodoni Moda.",
+      },
+    ],
+    note: {
+      pt: "Projeto de estudo com marca e cidade fictícias criadas por mim: a Marulho e Cabo Sereno não existem. Telefones, endereços, valores e números são de exemplo e as fotos vêm de banco de imagens.",
+      en: "A study project with a fictional brand and city I created: Marulho and Cabo Sereno do not exist. Phone numbers, addresses, prices and figures are placeholders and the photos come from stock libraries.",
+    },
+    screens: 5,
+  },
+  {
     id: "vulto",
     name: "VULTO",
     logo: "/media/logos/vulto.svg",
