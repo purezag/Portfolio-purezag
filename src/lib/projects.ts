@@ -359,8 +359,8 @@ export const projects: Project[] = [
       },
     ],
     note: {
-      pt: "As fotos, os dados e os nomes de estabelecimentos exibidos nas telas são de teste e não correspondem a locais reais.",
-      en: "The photos, data and venue names shown in the screens are test content and do not correspond to real places.",
+      pt: "Telas capturadas no iPhone com o app em funcionamento. Os locais são estabelecimentos de Pelotas da curadoria do app; avaliações e atividade de usuários são dados de demonstração.",
+      en: "Screens captured on iPhone with the app running. Venues are Pelotas businesses from the app's curation; user reviews and activity are demo data.",
     },
     screens: 8,
   },
