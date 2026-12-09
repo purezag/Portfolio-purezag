@@ -130,7 +130,7 @@ export default async function Image() {
           <span>{hero.stack}</span>
           <div style={{ display: "flex", alignItems: "center", gap: 10, color: FG }}>
             <span style={{ width: 9, height: 9, borderRadius: 9, background: SIGNAL }} />
-            <span>purezag.vercel.app</span>
+            <span>purezag.dev</span>
           </div>
         </div>
       </div>

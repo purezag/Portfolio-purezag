@@ -77,6 +77,8 @@ const pt = {
   contact: {
     eyebrow: "Contato",
     ctaFront: ["Vamos criar", "algo", "incrível."],
+    whatsapp: "Chamar no WhatsApp",
+    whatsappMessage: "Oi, Guilherme! Vi seu portfólio e quero conversar sobre um projeto.",
     social: "Redes",
     time: "Horário local",
     status: "Disponível para novos projetos",
@@ -161,6 +163,8 @@ const en: Dictionary = {
   contact: {
     eyebrow: "Contact",
     ctaFront: ["Let's create", "something", "amazing."],
+    whatsapp: "Message me on WhatsApp",
+    whatsappMessage: "Hi Guilherme! I saw your portfolio and would like to talk about a project.",
     social: "Social",
     time: "Local time",
     status: "Available for new projects",

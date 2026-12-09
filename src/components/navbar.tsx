@@ -6,7 +6,7 @@ import { Logo } from "@/components/logo";
 import { ArrowUpRight } from "@/components/icons";
 import { useLocalTime } from "@/hooks/use-local-time";
 import { cn } from "@/lib/cn";
-import { email, socials } from "@/lib/projects";
+import { email, socials, whatsapp, whatsappHref } from "@/lib/projects";
 import { useApp } from "@/providers/app-provider";
 
 const EXPO = [0.16, 1, 0.3, 1] as const;
@@ -177,6 +177,14 @@ export function Navbar() {
                 <span className="mono-label text-faint">{t.nav.reach}</span>
                 <a href={`mailto:${email}`} className="text-[15px] underline-offset-4 hover:underline">
                   {email}
+                </a>
+                <a
+                  href={whatsappHref(t.contact.whatsappMessage)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[15px] underline-offset-4 hover:underline"
+                >
+                  WhatsApp {whatsapp.display}
                 </a>
               </div>
               <div className="flex flex-col gap-2">

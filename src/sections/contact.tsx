@@ -1,10 +1,10 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { ArrowUp, ArrowUpRight } from "@/components/icons";
+import { ArrowUp, ArrowUpRight, WhatsApp } from "@/components/icons";
 import { FadeIn, SectionTag } from "@/components/reveal";
 import { useLocalTime } from "@/hooks/use-local-time";
-import { email, socials } from "@/lib/projects";
+import { email, socials, whatsapp, whatsappHref } from "@/lib/projects";
 import { useApp } from "@/providers/app-provider";
 
 function RollLine({ front, back, delay }: { front: ReactNode; back: ReactNode; delay: string }) {
@@ -45,7 +45,7 @@ export function Contact() {
         <SectionTag index="04">{t.contact.eyebrow}</SectionTag>
       </FadeIn>
 
-      <FadeIn inView delay={0.08} className="relative mt-10 pb-12 md:mt-14 md:pb-16">
+      <FadeIn inView delay={0.08} className="relative mt-10 pb-8 md:mt-14 md:pb-10">
         <a
           href={`mailto:${email}`}
           className="group inline-flex flex-col text-[clamp(3.1rem,13vw,10rem)] font-medium leading-[0.92] tracking-[-0.06em] outline-none"
@@ -70,6 +70,24 @@ export function Contact() {
               <ArrowUpRight className="size-[0.32em] transition-transform duration-700 ease-expo group-hover:rotate-45" />
             </span>
           </span>
+        </a>
+      </FadeIn>
+
+      <FadeIn inView delay={0.14} className="relative pb-12 md:pb-16">
+        <a
+          href={whatsappHref(t.contact.whatsappMessage)}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex items-center gap-3 rounded-full border border-line-strong py-2 pl-2 pr-5 transition-colors duration-500 hover:border-fg hover:bg-fg hover:text-bg"
+        >
+          <span className="grid size-9 place-items-center rounded-full bg-signal text-bg">
+            <WhatsApp className="size-[18px]" />
+          </span>
+          <span className="text-[15px] font-medium">{t.contact.whatsapp}</span>
+          <span className="hidden font-mono text-[12px] text-muted transition-colors duration-500 group-hover:text-bg sm:inline">
+            {whatsapp.display}
+          </span>
+          <ArrowUpRight className="size-3.5 transition-transform duration-500 ease-expo group-hover:rotate-45" />
         </a>
       </FadeIn>
 

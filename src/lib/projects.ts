@@ -556,3 +556,9 @@ export const socials = [
 ];
 
 export const email = "glhrmpureza@gmail.com";
+
+export const whatsapp = { display: "(53) 99171-9709", number: "5553991719709" };
+
+export function whatsappHref(message: string) {
+  return `https://wa.me/${whatsapp.number}?text=${encodeURIComponent(message)}`;
+}
