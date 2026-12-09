@@ -10,7 +10,7 @@ import { AppProvider } from "@/providers/app-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://purezag.vercel.app"),
+  metadataBase: new URL("https://purezag.dev"),
   title: "Guilherme Pureza — Desenvolvedor web & mobile",
   description:
     "Portfólio de Guilherme Pureza, desenvolvedor web e mobile. Sites, sistemas e aplicativos rápidos, responsivos e prontos para converter.",
